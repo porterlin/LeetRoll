@@ -39,7 +39,7 @@ LeetCode's Easy / Medium / Hard labels are coarse: two "Medium" problems can be 
 1. Install a userscript manager such as [Tampermonkey](https://www.tampermonkey.net/).
    > In Chrome and some other browsers you may need to turn on "Developer mode" or "Allow user scripts" on the extensions page before userscripts can run.
 2. Install LeetRoll (any one):
-   - Greasy Fork: *(link coming after release)*
+   - Greasy Fork: [LeetRoll on Greasy Fork](https://greasyfork.org/scripts/610688-leetroll-random-leetcode-problem-picker)
    - Directly from GitHub: [leetroll.user.js](https://github.com/porterlin/LeetRoll/raw/main/leetroll.user.js)
 
 ## Usage

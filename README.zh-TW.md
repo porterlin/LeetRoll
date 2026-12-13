@@ -39,7 +39,7 @@ LeetCode 內建的「簡單／中等／困難」分級太粗，同樣是「中�
 1. 先安裝使用者腳本管理器，例如 [Tampermonkey](https://www.tampermonkey.net/)。
    > Chrome 等瀏覽器可能需要在擴充功能頁面開啟「開發人員模式」或「允許使用者指令碼」，腳本才能執行。
 2. 安裝 LeetRoll（任選一個）：
-   - Greasy Fork：*（發布後補上連結）*
+   - Greasy Fork：[LeetRoll – Greasy Fork](https://greasyfork.org/scripts/610688-leetroll-random-leetcode-problem-picker)
    - 直接從 GitHub 安裝：[leetroll.user.js](https://github.com/porterlin/LeetRoll/raw/main/leetroll.user.js)
 
 ## 使用方法
