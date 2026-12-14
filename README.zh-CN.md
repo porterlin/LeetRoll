@@ -40,7 +40,7 @@ LeetCode 自带的「简单／中等／困难」分级太粗，同样是「中�
    > Chrome 等浏览器可能需要在扩展程序页面打开「开发者模式」或「允许用户脚本」，脚本才能运行。
 2. 安装 LeetRoll（任选一个）：
    - Greasy Fork：[LeetRoll – Greasy Fork](https://greasyfork.org/scripts/610688-leetroll-random-leetcode-problem-picker)
-   - 脚本猫脚本站：*（发布后补上链接）*
+   - 脚本猫脚本站：[LeetRoll – 脚本猫](https://scriptcat.org/script-show-page/9619)（中国大陆用户推荐）
    - 直接从 GitHub 安装：[leetroll.user.js](https://github.com/porterlin/LeetRoll/raw/main/leetroll.user.js)
 
 ## 使用方法
